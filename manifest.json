@@ -1,18 +1,18 @@
 {
   "app": "UnlockTool",
-  "version": "1.21",
-  "versionCode": 14,
+  "version": "1.22",
+  "versionCode": 15,
   "built": "2027-01-01",
-  "tools": 3133,
-  "saTools": 402,
-  "saReal": 385,
-  "hash": "fnv1a-8a3c02e3",
-  "notes": "1.21: +5 tools — «سيرفر Pally» (free Cloudflare Worker unlocktool-srv.saidcheckip.workers.dev wired into the app as assets/utsrv.js, no settings, auto on فحص): smart diagnosis /diag (model+chip+error+numbered plan+sections+today tip), error KB search /kb?q= (143 errors), model/chip/VID-PID search /model?q= (100 models + 62 VID/PID), daily updates /daily, server status; 5 tools in check+help + automatic block appended to فحص results (silent 5s timeout when offline). Same keystore; PIN 2006 once per launch. PC Companion 1.21.",
+  "tools": 3160,
+  "saTools": 404,
+  "saReal": 387,
+  "hash": "fnv1a-d8f952af",
+  "notes": "1.22: +27 tools — deep Dec-2026 research (China + GitHub), no FRP/iCloud/account bypass: CVE-2026-21204 & CVE-2026-21200 (Samsung bootloader SMR Dec 2026, live SPL check), CVE-2026-58956 (Samsung libavb modpowF4 DZH1->DZK2), CVE-2026-68600 (MediaTek DA ALPS11506914), CVE-2026-95408 (Pixel Watch eSE), OEMpocalypse (calif.io), RebirthRoot (14444 listener check), toolsfv Dec results (Fold6 SM-F956B OK / M55s blocked); Chimera 48.86.1308 (Carrier Relock/SSU/Read Codes <=2026-11-05), Octoplus 5.1.9 (Qualcomm Download), SamsTool 1.47 (SM6225-SM8750), Chimera Qualcomm programmers BIT; OnePlus 15/15T/15R donor ABL+EFISP (no Deep Test), Find X9 Ultra x9u chainload (25021/25022/25211), Deep Test eligibility (17/12/2026 rules); Pandora 10.5.16 MT6768 Transsion; EasyJTAG 3.9.3.0 SPI/UFS part number; Wear OS Dec 2026 SPL; Xiaomi 15 Ultra AVB server warning; Apple-only SA: watchOS 27.3/27.3.1 CVEs (APFS 113928, AppKit 145386, boringssl 114015), watchOS 26.6.2 + iOS 18.7.13 + iPadOS 17.7.12/26.7.5; GitHub live: Shark-en, x9u repos, GSM Fusion, AdaUnlocked BL status; check summary + auto block on فحص. Same keystore (installs over 1.21); PIN 2006. PC Companion 1.22 (allowlist + arbscan/otaripper/x9u-*/gbl-chainload).",
   "exploitWatch": {
-    "checkm8": "A5-A11 tethered (ipwndfu/palera1n/checkra1n); palera1n 2.4 stable + 3.0.0-beta5 (18 Dec 2026) for A8-A11 iOS 15+",
-    "usbliter8": "A12/A13 + Watch S4/S5 tethered via RP2350; Liter8 0.4.2 (iPhone 11/A13) tethered: run up to 27.2.1/27.3b1, experimental 27.3/27.3.1/27.4b1",
-    "jailbreak": "Dopamine 3.0.13: A12+ 15.0-17.3.1; A12/A13 18.7.1 and 26.0-26.0.1; A8-A11 15.0-18.7.1; no public jailbreak iOS 27 or A18/A19; TrollStore max 17.0; Terminus (kernel r/w, 26 Dec 2026) 27.0-27.2.1 exact pairs, fixed 27.3; iOS 27.3.1 (24C101) fixes MobileBackup exploit; Erosion 1.0; FilzaJailed27 3.9",
-    "appleWatch": "Watch S4/S5: usbliter8 (RP2350, tethered); no public BootROM exploit Watch S6+; Apple Watch S0-S3 checkm8 forensics only (iBUS adapter + Mac, passcode known); Elcomsoft IFT 10.11 Watch S4/S5; Activation Lock = Apple server (Apple ID / proof of purchase only)",
-    "android": "Temp root 2027 (locked bootloader, reboot clears): DirtyFrag CVE-2026-43284 (KMI 5.10-6.18), GhostLock CVE-2026-43499, CVE-2026-98260, Wacom 99491/98499/99490, UAR 143204/143466, DirtyWrap 145930, DirtyClone 43503, 64560, LSPromise 49881, fraggap 53362, Adreno 21479, futex 80775, QuestStack, kaeru; Temp Root Universal beta-4; agsu 2026.12.30; awesome-temporary-root feeds; MultiUnlock Temporal Root over ADB (kernel 5-6); vivo Y75 V2117 GhostLock; UnlockTool 2026.12.30.0 Samsung Snapdragon FRP Download Mode (91 models SPL<=2026-10); Chimera 48.76.1349 MTK Preloader; Unisoc SPD 2027; AB Lock 6.7; Pixel 10/11 CP4A.261205.008.B3/B2; Xiaomi QCOM 29-name permanent unlock; Mi Watch baiji XMWT01 MSM8909W CVE-2021-1905 temp root + permanent BL; Galaxy Watch4 DirtyFrag/One UI 6 downgrade; mtkclient-rs 0.8.0; FlashPilot 1.2.5; M5-unlock v0.2.0; Qualcomm GBL (HyperOS 3.0.304.0 patched)"
+    "checkm8": "A5-A11 tethered (ipwndfu/palera1n/checkra1n); palera1n 2.4 stable + 3.0.0-beta5 for A8-A11 iOS 15+",
+    "usbliter8": "A12/A13 + Watch S4/S5 tethered via RP2350; Liter8 0.4.2 (iPhone 11/A13) tethered; iOS 27.3.1 (24C101) closes MobileBackup path",
+    "jailbreak": "Dopamine 3.0.13: A12+ 15.0-17.3.1; A12/A13 18.7.1 and 26.0-26.0.1; A8-A11 15.0-18.7.1; no public jailbreak iOS 27 or A18/A19; Terminus 27.0-27.2.1 exact pairs (fixed 27.3); Erosion 1.0; FilzaJailed27 3.9",
+    "appleWatch": "watchOS 27.3 (14 Dec): APFS CVE-2026-113928, AppKit CVE-2026-145386 (Series 9+); watchOS 27.3.1 (21 Dec): boringssl CVE-2026-114015; watchOS 26.6.2 + iOS 18.7.13 + iPadOS 17.7.12 / 26.7.5 (21 Dec); no public BootROM exploit Watch S6+; Activation Lock = Apple server",
+    "android": "Dec 2026: CVE-2026-21204/21200 Samsung bootloader (SMR Dec 2026); CVE-2026-58956 Samsung libavb (DZH1 vulnerable, DZK2 fixed, no vbmeta write path); CVE-2026-68600 MediaTek DA (ALPS11506914); CVE-2026-95408 Pixel Watch eSE (SPL 2026-12-05); CVE-2026-25302 toolsfv (Fold6 SM-F956B unlocked 28 Dec; S24U DZG1->BYH2; M55s binary 3 no route; EZL1 closes); OnePlus 15 PLK110 donor ABL 16.0.2.401 + EFISP Mode 0 (GhostLock 6.12.58 / CVE-2026-98260 6.12.69), 15T Canoe 16.0.5.701 gbl_root_canoe + fake-relock; Find X9 Ultra x9u-preload-builder + x9u-gbl-chainload-app v0.4.2 (25021/25022/25211); OEMpocalypse (calif.io); RebirthRoot (Nothing 2 A065 / CMF 1 A015 / Camon 40 Pro 5G, port 14444); Pandora Ultra 10.5.16 MT6768 Transsion; Chimera 48.86.1308; Octoplus 5.1.9; SamsTool 1.47; EasyJTAG Classic 3.9.3.0; Xiaomi 15 Ultra+ AVB server (no downgrade/relock on 8 Elite+)"
   }
 }
