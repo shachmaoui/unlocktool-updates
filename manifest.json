@@ -1,13 +1,13 @@
 {
   "app": "UnlockTool",
-  "version": "1.20",
-  "versionCode": 13,
+  "version": "1.21",
+  "versionCode": 14,
   "built": "2027-01-01",
-  "tools": 3128,
+  "tools": 3133,
   "saTools": 402,
   "saReal": 385,
-  "hash": "fnv1a-5728d778",
-  "notes": "1.20: +39 tools. New section أكواد الشبكة (codes, +33): offline calculators for old models from published algorithms — Huawei modem v1 (NCK+Flash)/v2 (7 algos)/v3-201/all-in-one; ZTE old (NCK+SPCK), B03, B04, ZX297520V3 (Hisense H220m); Alcatel C700/Playboy/C717/EL03/V670, Mandarina Duck C820/C825, Miss Sixty S520, S215/S218/S219/S320/S321; BlackBerry MEP1..5 (232 MEP DB) + PRD->MEP (7110 PRD) + MEP search; Nokia DCT3/DCT4 Security Master Code + model generation checker; Motorola old 19980722/20080622; Samsung SGH old methods; Samsung Galaxy S nv_data.bin unlock code (0x1469/0x146E). Official carrier unlock flows by IMEI: MA/FR/ES/GB/US guides (19 carriers), search by name/MCC-MNC, eligibility checker (60/40 days, paid off, no past-due, not reported), request message generator (EN/FR/AR), ADB carrier read. Open DB/community: live TAC->model via FCCID.io (MoazEb+Osmocom) through new native httpGet; IMEI blacklist reality + official channels; live GitHub repo search (model / unlock calculators); XDA/GSMHosting/Reddit/4pda search links. Licence explainer (no server cloning): what needs server/credits vs local (10 ops), licence/box error translator (9 errors), live official sites status (Z3X/Octoplus/Chimera), official licence/credit check links, app-vs-server table. huawei (+4), samsung (+2: SGH old methods, Galaxy S nv_data reader). Auto block on check (فحص 1.20: carrier PLMN -> official unlock route). Native httpGet bridge added (CORS-free page reads). PC Companion 1.20. PIN 2006 once per launch.",
+  "hash": "fnv1a-8a3c02e3",
+  "notes": "1.21: +5 tools — «سيرفر Pally» (free Cloudflare Worker unlocktool-srv.saidcheckip.workers.dev wired into the app as assets/utsrv.js, no settings, auto on فحص): smart diagnosis /diag (model+chip+error+numbered plan+sections+today tip), error KB search /kb?q= (143 errors), model/chip/VID-PID search /model?q= (100 models + 62 VID/PID), daily updates /daily, server status; 5 tools in check+help + automatic block appended to فحص results (silent 5s timeout when offline). Same keystore; PIN 2006 once per launch. PC Companion 1.21.",
   "exploitWatch": {
     "checkm8": "A5-A11 tethered (ipwndfu/palera1n/checkra1n); palera1n 2.4 stable + 3.0.0-beta5 (18 Dec 2026) for A8-A11 iOS 15+",
     "usbliter8": "A12/A13 + Watch S4/S5 tethered via RP2350; Liter8 0.4.2 (iPhone 11/A13) tethered: run up to 27.2.1/27.3b1, experimental 27.3/27.3.1/27.4b1",
