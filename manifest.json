@@ -1,17 +1,17 @@
 {
   "app": "UnlockTool",
-  "version": "1.14",
-  "versionCode": 7,
+  "version": "1.15",
+  "versionCode": 8,
   "built": "2027-01-01",
-  "tools": 2677,
-  "saTools": 357,
-  "saReal": 340,
-  "hash": "fnv1a-6faec9cf",
-  "notes": "1.14: new section Chips (Unisoc/Spreadtrum, Rockchip, Allwinner, Amlogic: USB detect, BSL handshake, PAC/RKFW-RKAF/IMAGEWTY/Amlogic header parsers, PC tools) + firmware header parsers across sections (vbmeta AVB0, MTK preloader/boot0, AOTA smartwatch, Garmin GCD) + AVB flags calculator + 900E Sahara MemoryDebug + kamakiri/V6 checks + pymobiledevice3 new commands in SA (crash watch, dvt proclist/oslog/screenshot, pcap, btlogger, companion, mounter, doctor, amfi, tunneld) + iOS 26/27 jailbreak table (Dopamine 3.0.13, palera1n, Liter8, Terminus, TrollStore) + auto-scan block 1.14. PIN 2006 once per launch. SA Tajriba stays Apple-only.",
+  "tools": 2737,
+  "saTools": 368,
+  "saReal": 351,
+  "hash": "fnv1a-e6861857",
+  "notes": "1.15: Dec 2026 round + all exploits via PC Companion (labelled يحتاج PC): Samsung CVE-2026-25302 toolsfv (ADB check, FV parser, plan, toolsfv PC write) + 1Root-S26 (CVE-2026-99491 Wacom UAF / CVE-2026-98260) + Exynos 850 A21s loader; MTK Preloader Auth 2026 (MT6765/6768/6835/6991 + Dimensity 7100), Transsion META (ART 8.0.8.8), kamakiri PC, mtkclient-rs (seccfg/printgpt/vbmeta) PC; Qualcomm SM8850/SM8845 EDL unlock check, toolsfv partition check, GBL exploit check + PC runner (gbl_root_canoe/gbl_root_hawi), CVE-2026-25262 Sahara PoC PC; chips SoC detect, Xiaomi Unisoc (Redmi A7 Pro/POCO C81 Pro), Transsion platform, chip exploit table; watches OnePlus Watch 3 OPWRP v0.2.0 + ADB approval + A.127/A.165 CVE + Wear OS checks, Mi Watch baiji CVE-2021-1905; unlock router, Moto G Play 2024 bufswap, Huawei MediaPad M5 MTNC-1.1 (+PC), iQOO Z8/Neo5; check: Wacom kernel verdict, temp-root readiness, CVE table, live USB exploit map; ADB props/by-name/uhid/wireless; PC-RE Crucible, VioletToolBox, GitHub releases, UnlockTool.org search, generic PC runner; SA (Apple only) +11: Liter8 0.4.2 table, palera1n 2.4/3.0b5, fake-jailbreak detector, A13 identifiers, GitHub releases, and PC exploits checkm8/ipwndfu, palera1n, checkra1n, usbliter8, Liter8, irecovery; auto-scan 1.15. PIN 2006 once per launch. SA Tajriba stays Apple-only.",
   "exploitWatch": {
-    "checkm8": "A5-A11 tethered (ipwndfu/palera1n/checkra1n); palera1n iOS/iPadOS 15.0-18.7.13",
-    "usbliter8": "A12/A13 + Watch S4/S5 tethered via RP2350 (18 Jun 2026); Liter8 0.4.2 (iPhone 11/A13) tethered up to iOS 27.3 beta 1",
+    "checkm8": "A5-A11 tethered (ipwndfu/palera1n/checkra1n); palera1n 2.4 stable + 3.0.0-beta5 (18 Dec 2026) for A8-A11 iOS 15+",
+    "usbliter8": "A12/A13 + Watch S4/S5 tethered via RP2350; Liter8 0.4.2 (iPhone 11/A13) tethered: run up to 27.2.1/27.3b1, experimental 27.3/27.3.1/27.4b1",
     "jailbreak": "Dopamine 3.0.13: A12+ 15.0-17.3.1; A12/A13 also 18.7.1 and 26.0-26.0.1; A8-A11 15.0-18.7.1; no public jailbreak iOS 27 or A18/A19; TrollStore max 17.0",
-    "a14plus": "no public BootROM exploit as of 2027-01-01"
+    "android": "CVE-2026-25302 toolsfv (SM-F956B F956BXXS4DZI1 + SM-S928B S928BXXU5DZDP confirmed; EZL1 closes); CVE-2026-99491 Wacom UAF (1Root-S26, fixed 5.10.275/5.15.226/6.1.193/6.6.163/6.12.117/6.18.61/7.3.2 + GKI 6.12.97); CVE-2026-25262 Sahara ELF (MDM9x07/45/55/65, MSM8909/8916/8952, SDX50; no validated public PoC); GBL (SD 8 Elite Gen 5, Xiaomi 17 etc., fixed early Mar 2026 / HyperOS 3.0.304.0); MTK preloader auth 2026 (MT6765/6768/6835/6991, D7100)"
   }
 }
