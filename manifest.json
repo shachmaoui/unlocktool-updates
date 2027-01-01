@@ -1,13 +1,13 @@
 {
   "app": "UnlockTool",
-  "version": "1.12",
-  "versionCode": 5,
+  "version": "1.13",
+  "versionCode": 6,
   "built": "2027-01-01",
-  "tools": 2569,
+  "tools": 2629,
   "saTools": 345,
   "saReal": 328,
-  "hash": "fnv1a-a52695e3",
-  "notes": "Final version (PIN 2006 once per launch). +125 Apple-only tools in SA Tajriba: Apple problems knowledge base (72 issues: bootloop, restore error codes 4013/4005/3194..., baseband, Activation, DFU/Recovery, Parts Pairing, hardware, iOS/jailbreak, Apple Watch, USB) + diagnosis/decision tools. SA Tajriba is Apple-only.",
+  "hash": "fnv1a-4cee2846",
+  "notes": "1.13: +60 cross-device RE tools across sections (VID/PID fingerprint DB, auto mode-detect ADB/Fastboot/EDL/BROM/DFU/Download, cross-brand error KB, general USB check, chip info at BROM/EDL, battery health via sysfs, panic/log analyser, any-brand dump analysis, smartwatch tools Wear OS/Galaxy/Garmin/Fitbit/Amazfit, daily GitHub update check) + expanded auto-scan block appended to the check result. PIN 2006 once per launch. SA Tajriba stays Apple-only.",
   "exploitWatch": {
     "checkm8": "A5-A11 tethered (ipwndfu/palera1n/checkra1n)",
     "usbliter8": "A12/A13 + Watch S4/S5 tethered via RP2350 (18 Jun 2026)",
