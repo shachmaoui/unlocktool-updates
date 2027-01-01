@@ -1,13 +1,18 @@
 {
   "app": "UnlockTool",
-  "version": "1.22",
-  "versionCode": 15,
+  "version": "1.23",
+  "versionCode": 16,
   "built": "2027-01-01",
-  "tools": 3160,
+  "tools": 3173,
   "saTools": 404,
   "saReal": 387,
-  "hash": "fnv1a-d8f952af",
-  "notes": "1.22: +27 tools — deep Dec-2026 research (China + GitHub), no FRP/iCloud/account bypass: CVE-2026-21204 & CVE-2026-21200 (Samsung bootloader SMR Dec 2026, live SPL check), CVE-2026-58956 (Samsung libavb modpowF4 DZH1->DZK2), CVE-2026-68600 (MediaTek DA ALPS11506914), CVE-2026-95408 (Pixel Watch eSE), OEMpocalypse (calif.io), RebirthRoot (14444 listener check), toolsfv Dec results (Fold6 SM-F956B OK / M55s blocked); Chimera 48.86.1308 (Carrier Relock/SSU/Read Codes <=2026-11-05), Octoplus 5.1.9 (Qualcomm Download), SamsTool 1.47 (SM6225-SM8750), Chimera Qualcomm programmers BIT; OnePlus 15/15T/15R donor ABL+EFISP (no Deep Test), Find X9 Ultra x9u chainload (25021/25022/25211), Deep Test eligibility (17/12/2026 rules); Pandora 10.5.16 MT6768 Transsion; EasyJTAG 3.9.3.0 SPI/UFS part number; Wear OS Dec 2026 SPL; Xiaomi 15 Ultra AVB server warning; Apple-only SA: watchOS 27.3/27.3.1 CVEs (APFS 113928, AppKit 145386, boringssl 114015), watchOS 26.6.2 + iOS 18.7.13 + iPadOS 17.7.12/26.7.5; GitHub live: Shark-en, x9u repos, GSM Fusion, AdaUnlocked BL status; check summary + auto block on فحص. Same keystore (installs over 1.21); PIN 2006. PC Companion 1.22 (allowlist + arbscan/otaripper/x9u-*/gbl-chainload).",
+  "hash": "fnv1a-0958e6b7",
+  "notes": "1.23: +13 tools — HH71VM NCK/NSCK/SPCK/SIM/C/Other/T6 (SHA-1, sowarden/hh71vm-nck-gen), code types NCK/NSCK/SPCK/CPCK/MCK, IMEI/TAC+Luhn via Pally server /tac (117,796 TAC), official carrier unlock routes CA/AU/TN/FR via /carrier, Tunisia Sajalni (*999# + CERT), Australia AMTA, GSMA Device Check + ANRT MA, Huawei modem V5/V4 (no free calc) + V1/V2/V3 live, Xiaomi bootloader 2026 rules (CN closed 31 Dec 2025; Global Community 5.3.31+, 30 days, 50/day, 1 year, 336h), 1.23 summary + auto block on فحص. REMOTE CONTROL: app polls https://raw.githubusercontent.com/shachmaoui/unlocktool-remote/main/command.json every 3 s, no token; runs each new id once: check/فحص, diag/تشخيص, tool (title or id), agent (text), say, ping. Same keystore (installs over 1.22); PIN 2006. PC Companion 1.23.",
+  "remote": {
+    "url": "https://raw.githubusercontent.com/shachmaoui/unlocktool-remote/main/command.json",
+    "intervalMs": 3000,
+    "auth": "none"
+  },
   "exploitWatch": {
     "checkm8": "A5-A11 tethered (ipwndfu/palera1n/checkra1n); palera1n 2.4 stable + 3.0.0-beta5 for A8-A11 iOS 15+",
     "usbliter8": "A12/A13 + Watch S4/S5 tethered via RP2350; Liter8 0.4.2 (iPhone 11/A13) tethered; iOS 27.3.1 (24C101) closes MobileBackup path",
