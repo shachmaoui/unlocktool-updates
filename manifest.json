@@ -1,16 +1,17 @@
 {
   "app": "UnlockTool",
-  "version": "1.13",
-  "versionCode": 6,
+  "version": "1.14",
+  "versionCode": 7,
   "built": "2027-01-01",
-  "tools": 2629,
-  "saTools": 345,
-  "saReal": 328,
-  "hash": "fnv1a-4cee2846",
-  "notes": "1.13: +60 cross-device RE tools across sections (VID/PID fingerprint DB, auto mode-detect ADB/Fastboot/EDL/BROM/DFU/Download, cross-brand error KB, general USB check, chip info at BROM/EDL, battery health via sysfs, panic/log analyser, any-brand dump analysis, smartwatch tools Wear OS/Galaxy/Garmin/Fitbit/Amazfit, daily GitHub update check) + expanded auto-scan block appended to the check result. PIN 2006 once per launch. SA Tajriba stays Apple-only.",
+  "tools": 2677,
+  "saTools": 357,
+  "saReal": 340,
+  "hash": "fnv1a-6faec9cf",
+  "notes": "1.14: new section Chips (Unisoc/Spreadtrum, Rockchip, Allwinner, Amlogic: USB detect, BSL handshake, PAC/RKFW-RKAF/IMAGEWTY/Amlogic header parsers, PC tools) + firmware header parsers across sections (vbmeta AVB0, MTK preloader/boot0, AOTA smartwatch, Garmin GCD) + AVB flags calculator + 900E Sahara MemoryDebug + kamakiri/V6 checks + pymobiledevice3 new commands in SA (crash watch, dvt proclist/oslog/screenshot, pcap, btlogger, companion, mounter, doctor, amfi, tunneld) + iOS 26/27 jailbreak table (Dopamine 3.0.13, palera1n, Liter8, Terminus, TrollStore) + auto-scan block 1.14. PIN 2006 once per launch. SA Tajriba stays Apple-only.",
   "exploitWatch": {
-    "checkm8": "A5-A11 tethered (ipwndfu/palera1n/checkra1n)",
-    "usbliter8": "A12/A13 + Watch S4/S5 tethered via RP2350 (18 Jun 2026)",
+    "checkm8": "A5-A11 tethered (ipwndfu/palera1n/checkra1n); palera1n iOS/iPadOS 15.0-18.7.13",
+    "usbliter8": "A12/A13 + Watch S4/S5 tethered via RP2350 (18 Jun 2026); Liter8 0.4.2 (iPhone 11/A13) tethered up to iOS 27.3 beta 1",
+    "jailbreak": "Dopamine 3.0.13: A12+ 15.0-17.3.1; A12/A13 also 18.7.1 and 26.0-26.0.1; A8-A11 15.0-18.7.1; no public jailbreak iOS 27 or A18/A19; TrollStore max 17.0",
     "a14plus": "no public BootROM exploit as of 2027-01-01"
   }
 }
