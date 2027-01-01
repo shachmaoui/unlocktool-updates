@@ -1,17 +1,17 @@
 {
   "app": "UnlockTool",
-  "version": "1.16",
-  "versionCode": 9,
+  "version": "1.17",
+  "versionCode": 10,
   "built": "2027-01-01",
-  "tools": 2897,
-  "saTools": 370,
-  "saReal": 353,
-  "hash": "fnv1a-b9795620",
-  "notes": "1.16: 55-exploit vulns catalogue (19 new: Unisoc BSL, Huawei old unlock, Samsung S-Boot old, unc0ver/Taurine, Dirty Pipe CVE-2022-0847, HyperOS BL bypass, Wear OS fastboot unlock, Pixel modem read, AVB eng vbmeta, iBEC/DFU analysis, CVE-2024-43047, CVE-2024-0044, CVE-2023-21493, iOS 17/18 no-jailbreak note, d0wnp0ur CVE-2026-132519, QuietFrame, CVE-2026-113968 BT pairing, CVE-2026-114015 AirDrop cert, iOS 27.3 kernel CVEs) + 100 real tools 31-130: USB descriptor anomaly, BROM timing oracle, Sahara HELLO fuzz, fastboot sweeper, AT probe, ADB services, PIT faults, Wear GATT, DFU prober, fingerprint correlation, DFU descriptor fuzz, hidden getvar dump, secrets scan, BROM reg peek, GPT mismatch, KG/RMM, Wear root, watch OTA probe, clone detector, chipset/firmware mismatch, package sig clone, PIT sig check, Firehose loader hash, firmware diff, battery serial, PD audit, eMMC CID, UFS serial, MTK engineer mode, system hash, Xiaomi token, Huawei bootinfo, OPPO/Realme, Vivo, Sony, Moto, OnePlus/Nothing, Wear bootloader, Garmin OTA, Amazfit sig, panic clustering, USB replay, unlock token, OUI lookup, band checker, SIM lock AT, eSIM, SE detect, BLE pairing keys, firmware downloader, getprop diff, Knox version, RMM prenormal, HyperOS region, Huawei eRecovery, vivo/oppo factory, MTK DAA/SBC, QDLoader auth, HR sensor, Garmin XML, fastboot fuzzer, USB CT fuzzer, ADB service fuzz, AT fuzz, BLE GATT fuzz, descriptor corpus, getvar corpus, bugreport detective, watch OTA fuzz, USB class classifier, MTP/PTP fuzz, mass-storage fuzz, ADB sync fuzz, Odin corpus, EDL XML diff, MTK cmd corpus, watch header corpus, BT SDP, audio/HID, anomaly timeline, USB reset timing, Odin session fuzz, oem corpus, ADB root probe, BLE perm audit, USB hub, EDL LUN, UFS descriptor, vendor ctrl scan, severity scorer, plus Pally RE 121-130. Auto-scan 1.16 block + timeline (localStorage). SA تجربة stays Apple-only (+2 Apple DFU tools). Java: usbDesc (getRawDescriptors) + usbDetail dcls/dsub/dproto/bcd. PC Companion 1.16. PIN 2006 once per launch.",
+  "tools": 2963,
+  "saTools": 385,
+  "saReal": 368,
+  "hash": "fnv1a-58582da0",
+  "notes": "1.17: +66 tools. Vulns (+14): Terminus 45 pairs, d0wnp0ur CVE-2026-132519, Liter8 0.4.1/0.4.2 profiles, ios27-jb-tracker, Samsung DZG1->BYH2, ART 8.0.8.8, UnlockTool 2026.12.27.0, Chimera BIT, crUCible BootPatcher, MDM Fix Tool 1.0.2.0, NVD live CVE, live device vs 1.17, SPL verdict, r0dump, live DZG1. SA (Apple only, +6): RP2350/usbliter8 USB check, ipsw.me signing by device+version, signed list, Info.plist/Manifest.plist build read, Apple Watch USB, ios27-jb-tracker change detect. Watch (+10): Garmin GCD toolkit (4KB header + 9-byte records 01 00 01 00, 0xDC/0x4C/0x64/0x67), GCD resource/entropy analyze, Gadgetbridge 2026.12.0 live + model lookup, Galaxy Watch8 Wear OS 6 wireless ADB x5, GCD from URL. UFS (+4): payload.bin CrAU parse, cronos boot-diff, AFFT classify, cronos dump --adb. Chips (+3): super sparse header, ELF libs, AFFT boot header v0-v4. PCtools (+6): cronos, r0dump, AFFT, payload-extractor, garmin-gcd-toolkit, gcd-tool. ADB +5, check +3, help +3, samsung +1 (A21s Exynos 850 live), xiaomi +1 (HyperOS 3.0.304.0 GBL block), unlock +1. Auto-scan 1.17 block. PC Companion 1.17 (cronos, gcd-tool). PIN 2006 once per launch.",
   "exploitWatch": {
     "checkm8": "A5-A11 tethered (ipwndfu/palera1n/checkra1n); palera1n 2.4 stable + 3.0.0-beta5 (18 Dec 2026) for A8-A11 iOS 15+",
     "usbliter8": "A12/A13 + Watch S4/S5 tethered via RP2350; Liter8 0.4.2 (iPhone 11/A13) tethered: run up to 27.2.1/27.3b1, experimental 27.3/27.3.1/27.4b1",
-    "jailbreak": "Dopamine 3.0.13: A12+ 15.0-17.3.1; A12/A13 also 18.7.1 and 26.0-26.0.1; A8-A11 15.0-18.7.1; no public jailbreak iOS 27 or A18/A19; TrollStore max 17.0",
-    "android": "CVE-2026-25302 toolsfv (SM-F956B F956BXXS4DZI1 + SM-S928B S928BXXU5DZDP confirmed; EZL1 closes); CVE-2026-99491 Wacom UAF (1Root-S26, fixed 5.10.275/5.15.226/6.1.193/6.6.163/6.12.117/6.18.61/7.3.2 + GKI 6.12.97); CVE-2026-25262 Sahara ELF (MDM9x07/45/55/65, MSM8909/8916/8952, SDX50; no validated public PoC); GBL (SD 8 Elite Gen 5, Xiaomi 17 etc., fixed early Mar 2026 / HyperOS 3.0.304.0); MTK preloader auth 2026 (MT6765/6768/6835/6991, D7100)"
+    "jailbreak": "Dopamine 3.0.13: A12+ 15.0-17.3.1; A12/A13 also 18.7.1 and 26.0-26.0.1; A8-A11 15.0-18.7.1; no public jailbreak iOS 27 or A18/A19; TrollStore max 17.0; Terminus (kernel r/w) iOS 27.0-27.2.1 on 45 device/build pairs, fixed in 27.3",
+    "android": "CVE-2026-25302 toolsfv (SM-F956B + SM-S928B, EZL1 closes); CVE-2026-99491 Wacom UAF (1Root-S26, Dec 2026); Samsung DZG1->BYH2 bootloader unlock (S928B, rollback<=6, EZL1 closes); CVE-2026-25262 Sahara ELF; GBL (SD 8 Elite Gen 5, fixed Mar 2026 / HyperOS 3.0.304.0); MTK Preloader Auth 2026 (MT6765/6768/6835/6991, D7100); r0dump Android 16 ART DEX dump (LineageOS 23.2 / OnePlus 9); cronos (OWLXS, 26 Dec 2026) firmware blob extractor + dependency closure; AFFT Toolkit 2.3.0; payload-extractor 1.5.0"
   }
 }
