@@ -1,0 +1,16 @@
+{
+  "app": "UnlockTool",
+  "version": "1.11",
+  "versionCode": 3,
+  "built": "2027-01-01",
+  "tools": 2444,
+  "saTools": 220,
+  "saReal": 203,
+  "hash": "fnv1a-83b69a2f",
+  "notes": "SA Tajriba is Apple-only. +392 tools in 1.11: checkm8 family, EDL/qdl, mtkclient, samloader/odin4/Heimdall, Apple SA RE, USB-OTG lab in check/adb sections.",
+  "exploitWatch": {
+    "checkm8": "A5-A11 tethered (ipwndfu/palera1n/checkra1n)",
+    "usbliter8": "A12/A13 + Watch S4/S5 tethered via RP2350 (18 Jun 2026)",
+    "a14plus": "no public BootROM exploit as of 2027-01-01"
+  }
+}
